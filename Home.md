@@ -1,1 +1,1 @@
-This program acts like rudimentary cmd shell. The commands are basic but do work. Avoid exiting the program through its main window system menu, this will instantly terminate Microsoft Visual Basic which will result in a loss of any unsaved code.
+This program acts like rudimentary cmd shell. The commands are basic but do really work. Avoid exiting the program through its main window system menu, this will instantly terminate Microsoft Visual Basic which will result in a loss of any unsaved code.
