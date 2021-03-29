@@ -5,7 +5,9 @@ This program acts like rudimentary cmd shell. The commands are basic but do real
 [Tips]
 
 Add the following section to the project (*.vbp) file:
+
 [VBCompiler]
+
 LinkSwitches=/SUBSYSTEM:CONSOLE
 
 This will create an executable that fully runs as a console program instead of a GUI program that happens to have a console window.
